@@ -1,169 +1,10 @@
-[00:00:00.549] Server  LOG      ✓ Ready in 375ms
-[00:00:27.856] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:28.046] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:28.046] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:28.046] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764801837930}
-[00:01:13.472] Server  LOG      ✓ Compiled in 142ms
-[00:01:13.744] Server  LOG      ✓ Compiled in 57ms
-[00:01:14.143] Server  LOG      ✓ Compiled in 175ms
-[00:01:19.318] Server  LOG      ✓ Compiled in 30ms
-[00:01:20.000] Server  LOG      ✓ Compiled in 33ms
-[00:01:20.367] Server  LOG      ✓ Compiled in 115ms
-[00:01:21.025] Server  LOG      ✓ Compiled in 26ms
-[00:01:21.322] Server  LOG      ✓ Compiled in 22ms
-[00:01:21.877] Server  LOG      ✓ Compiled in 41ms
-[00:01:22.562] Server  LOG      ✓ Compiled in 50ms
-[00:01:22.948] Server  LOG      ✓ Compiled in 35ms
-[00:01:25.064] Server  LOG      ✓ Compiled in 21ms
-[00:03:22.591] Server  LOG      ✓ Compiled in 198ms
-[00:03:42.297] Server  LOG      ✓ Compiled in 243ms
-[00:03:50.507] Server  LOG      ✓ Compiled in 237ms
-[00:04:31.208] Server  LOG      ✓ Compiled in 148ms
-[00:04:32.236] Server  LOG      ✓ Compiled in 80ms
-[00:04:49.551] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:49.685] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:49.685] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/active-windows","route":"/active-windows"}
-[00:04:49.685] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802099585}
-[00:04:51.051] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:51.187] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:51.187] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:04:51.187] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802101087}
-[00:04:53.255] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:53.386] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:53.386] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/success-rate","route":"/success-rate"}
-[00:04:53.386] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802103287}
-[00:04:54.074] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:54.207] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:54.207] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:04:54.207] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802104108}
-[00:04:54.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802104669}
-[00:04:55.760] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802105660}
-[00:04:56.757] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:56.886] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:56.886] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/flowers","route":"/flowers"}
-[00:04:56.886] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/flowers color: rgb(120, 120, 120) color: inherit {"dp":"/flowers","o":"http://localhost:3000/flowers","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802106787}
-[00:04:57.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:57.662] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:04:57.662] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:04:57.662] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802107562}
-[00:05:26.072] Browser LOG     [v0] PerformancePage rendering
-[00:05:26.072] Browser LOG     [v0] PerformancePage rendering
-[00:05:26.072] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802135973}
-[00:05:27.710] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802137595}
-[00:05:29.440] Browser LOG     [v0] PerformancePage rendering
-[00:05:29.440] Browser LOG     [v0] PerformancePage rendering
-[00:05:29.440] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802139340}
-[00:05:30.221] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802140121}
-[00:06:17.569] Server  LOG      ✓ Compiled in 132ms
-[00:06:43.400] Server  LOG      ✓ Compiled in 275ms
-[00:06:49.273] Server  LOG      ✓ Compiled in 214ms
-[00:08:55.996] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802345898}
-[00:09:01.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802351253}
-[00:09:02.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802352263}
-[00:09:04.408] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802354295}
-[00:09:55.357] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-6 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-6","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802405261}
-[00:11:23.420] Server  LOG      ✓ Compiled in 123ms
-[00:11:26.083] Server  LOG      ✓ Compiled in 154ms
-[00:11:31.645] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802501532}
-[00:11:44.325] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802514228}
-[00:11:46.282] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802516168}
-[00:12:32.849] Browser LOG     [v0] PerformancePage rendering
-[00:12:32.849] Browser LOG     [v0] PerformancePage rendering
-[00:12:32.849] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802562753}
-[00:12:34.266] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802564152}
-[00:12:35.446] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802565351}
-[00:12:43.044] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802572931}
-[00:12:46.185] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-6 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-6","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802576087}
-[00:17:15.729] Server  LOG      ✓ Compiled in 212ms
-[00:17:25.356] Server  LOG      ✓ Compiled in 42ms
-[00:17:41.138] Server  LOG      ✓ Compiled in 79ms
-[00:17:43.943] Server  LOG      ✓ Compiled in 42ms
-[00:17:49.168] Server  LOG      ✓ Compiled in 91ms
-[00:17:57.678] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764802887565}
-[00:18:01.483] Server  LOG      ✓ Compiled in 204ms
-[00:18:06.035] Server  LOG      ✓ Compiled in 42ms
-[00:18:13.289] Server  LOG      ✓ Compiled in 31ms
-[00:18:33.212] Server  LOG      ✓ Compiled in 134ms
-[00:18:41.153] Server  LOG      ✓ Compiled in 71ms
-[00:20:25.659] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803035569}
-[00:20:28.666] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803038577}
-[00:20:40.124] Server  LOG      ✓ Compiled in 160ms
-[00:20:47.822] Server  LOG      ✓ Compiled in 84ms
-[00:20:48.121] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-7 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-7","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803058032}
-[00:20:50.527] Server  LOG      ✓ Compiled in 102ms
-[00:21:16.462] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:21:16.712] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:21:16.712] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:21:16.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803086623}
-[00:22:27.540] Server  LOG      ✓ Compiled in 120ms
-[00:22:31.776] Server  LOG      ✓ Compiled in 117ms
-[00:22:31.880] Browser ERROR   ./components/onboarding/steps/zone-selection-step.tsx:79:10
-Ecmascript file had an error
-  77 | }
-  78 |
-> 79 | import { useState } from "react"
-     |          ^^^^^^^^
-  80 |
-
-the name `useState` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./components/onboarding/steps/zone-selection-step.tsx [Client Component Browser]
-    ./components/onboarding/onboarding-flow.tsx [Client Component Browser]
-    ./app/page.tsx [Client Component Browser]
-    ./app/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./components/onboarding/steps/zone-selection-step.tsx [Client Component SSR]
-    ./components/onboarding/onboarding-flow.tsx [Client Component SSR]
-    ./app/page.tsx [Client Component SSR]
-    ./app/page.tsx [Server Component]
-[00:22:32.161] Browser ERROR   ./components/onboarding/steps/zone-selection-step.tsx:79:10
-Ecmascript file had an error
-  77 | }
-  78 |
-> 79 | import { useState } from "react"
-     |          ^^^^^^^^
-  80 |
-
-the name `useState` is defined multiple times
-
-Import traces:
-  Client Component Browser:
-    ./components/onboarding/steps/zone-selection-step.tsx [Client Component Browser]
-    ./components/onboarding/onboarding-flow.tsx [Client Component Browser]
-    ./app/page.tsx [Client Component Browser]
-    ./app/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./components/onboarding/steps/zone-selection-step.tsx [Client Component SSR]
-    ./components/onboarding/onboarding-flow.tsx [Client Component SSR]
-    ./app/page.tsx [Client Component SSR]
-    ./app/page.tsx [Server Component]
-[00:22:40.664] Server  LOG      ✓ Compiled in 106ms
-[00:24:37.317] Server  LOG      ✓ Compiled in 157ms
-[00:25:03.687] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/flowers color: rgb(120, 120, 120) color: inherit {"dp":"/flowers","o":"http://localhost:3000/flowers","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803313600}
-[00:25:07.864] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803317760}
-[00:25:20.140] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803330051}
-[00:25:56.074] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803365968}
-[00:26:00.995] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803370892}
-[00:26:05.363] Server  LOG      ✓ Compiled in 95ms
-[00:26:39.796] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803409712}
-[00:27:10.675] Server  LOG      ✓ Compiled in 87ms
-[00:27:11.159] Browser ERROR   uncaughtError: ReferenceError: cols is not defined
-[00:27:14.284] Browser ERROR   uncaughtError: ReferenceError: cols is not defined
-[00:27:14.284] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803444186}
-[00:27:29.862] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:27:29.863] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:27:29.927] Server  LOG      ✓ Compiled in 121ms
-[00:27:30.185] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803459887}
-[00:27:30.325] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:27:30.834] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:27:31.162] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:27:31.163] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:27:31.163] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803460417}
-[00:27:31.173] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:00:00.593] Server  LOG      ✓ Ready in 388ms
+[00:00:02.737] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:02.897] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:02.897] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:02.897] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808104517}
+[00:00:03.452] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:04.466] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -198,1578 +39,465 @@ It can also happen if the client has a browser extension installed which messes 
                         >
                   ...
 
-[00:27:31.173] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:27:31.173] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:27:31.173] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803460931}
-[00:27:41.363] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803471281}
-[00:30:00.574] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803610479}
-[00:30:49.808] Server  LOG      ✓ Compiled in 232ms
-[00:31:13.852] Server  LOG      ✓ Compiled in 85ms
-[00:31:18.617] Server  LOG      ✓ Compiled in 103ms
-[00:31:33.910] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803703830}
-[00:31:58.666] Server  LOG      ✓ Compiled in 143ms
-[00:32:15.883] Server  LOG      ✓ Compiled in 169ms
-[00:33:18.576] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803808485}
-[00:34:14.384] Server  LOG      ✓ Compiled in 248ms
-[00:34:18.956] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803868879}
-[00:34:26.321] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803876228}
-[00:34:27.846] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803877768}
-[00:34:29.804] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803879711}
-[00:34:30.755] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803880678}
-[00:34:43.814] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803893707}
-[00:34:44.612] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803894535}
-[00:34:44.763] Server  LOG      ✓ Compiled in 146ms
-[00:34:53.376] Server  LOG      ✓ Compiled in 56ms
-[00:35:27.671] Server  LOG      ✓ Compiled in 49ms
-[00:35:44.887] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803954797}
-[00:35:55.002] Server  LOG      ✓ Compiled in 137ms
-[00:36:25.886] Browser LOG     [v0] PerformancePage rendering
-[00:36:25.886] Browser LOG     [v0] PerformancePage rendering
-[00:36:25.886] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803995811}
-[00:36:27.246] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764803997151}
-[00:36:49.307] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804019230}
-[00:37:31.110] Server  LOG      ✓ Compiled in 202ms
-[00:37:45.270] Server  LOG      ✓ Compiled in 110ms
-[00:37:46.029] Server  LOG      ✓ Compiled in 39ms
-[00:37:55.953] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804085862}
-[00:38:12.656] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/flowers color: rgb(120, 120, 120) color: inherit {"dp":"/flowers","o":"http://localhost:3000/flowers","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804102581}
-[00:38:17.959] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804107868}
-[00:38:23.012] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804112936}
-[00:38:30.212] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804120115}
-[00:38:36.843] Server  LOG      ✓ Compiled in 155ms
-[00:38:41.355] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:38:41.537] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:38:41.537] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:38:41.537] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804131462}
-[00:38:42.963] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:38:43.091] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:38:43.091] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:38:43.091] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804133017}
-[00:38:52.968] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:38:53.135] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:38:53.135] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:38:53.135] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804143061}
-[00:38:57.820] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804147744}
-[00:39:39.753] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804189665}
-[00:39:56.876] Server  LOG      ✓ Compiled in 69ms
-[00:39:58.520] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804208445}
-[00:40:01.230] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804211140}
-[00:40:02.007] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804211934}
-[00:40:05.434] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804215343}
-[00:40:08.191] Server  LOG      ✓ Compiled in 123ms
-[00:40:14.353] Server  LOG      ✓ Compiled in 153ms
-[00:40:22.019] Server  LOG      ✓ Compiled in 94ms
-[00:40:29.742] Server  LOG      ✓ Compiled in 268ms
-[00:40:40.663] Server  LOG      ✓ Compiled in 79ms
-[00:40:48.301] Server  LOG      ✓ Compiled in 86ms
-[00:40:54.322] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804264247}
-[00:40:56.754] Server  LOG      ✓ Compiled in 168ms
-[00:41:05.510] Server  LOG      ✓ Compiled in 109ms
-[00:41:17.048] Server  LOG      ✓ Compiled in 48ms
-[00:41:18.479] Server  LOG      ✓ Compiled in 100ms
-[00:41:29.332] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804299233}
-[00:41:35.609] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804305535}
-[00:41:37.171] Server  LOG      ✓ Compiled in 128ms
-[00:41:38.735] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804308650}
-[00:41:40.599] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804310526}
-[00:41:42.840] Server  LOG      ✓ Compiled in 90ms
-[00:42:10.474] Server  LOG      ✓ Compiled in 28ms
-[00:42:12.365] Server  LOG      ✓ Compiled in 34ms
-[00:42:16.678] Server  LOG      ✓ Compiled in 31ms
-[00:42:19.308] Server  LOG      ✓ Compiled in 43ms
-[00:42:52.392] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804382306}
-[00:42:59.354] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804389283}
-[00:43:00.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804390276}
-[00:43:00.878] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804390806}
-[00:43:01.765] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804391677}
-[00:43:02.358] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804392285}
-[00:43:06.682] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804396592}
-[00:45:45.830] Server  LOG      ✓ Compiled in 110ms
-[00:45:49.952] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:45:50.095] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:45:50.095] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:45:50.095] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804560025}
-[00:46:14.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804584060}
-[00:46:28.364] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804598275}
-[00:46:29.208] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804599138}
-[00:46:32.153] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804602062}
-[00:46:34.966] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-5 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-5","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804604897}
-[00:46:36.083] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804606000}
-[00:46:41.880] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:46:41.997] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:46:41.997] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/insights","route":"/insights"}
-[00:46:41.997] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804611928}
-[00:46:44.114] Server  LOG      ✓ Compiled in 201ms
-[00:46:46.316] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804616231}
-[00:46:55.337] Server  LOG      ✓ Compiled in 104ms
-[00:46:58.669] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:46:58.782] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:46:58.782] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/insights","route":"/insights"}
-[00:46:58.782] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804628715}
-[00:47:00.265] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804630182}
-[00:47:04.068] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:47:04.182] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:47:04.182] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/insights","route":"/insights"}
-[00:47:04.182] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804634113}
-[00:47:05.060] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804634978}
-[00:47:28.952] Server  LOG      ✓ Compiled in 40ms
-[00:47:31.154] Server  LOG      ✓ Compiled in 78ms
-[00:47:57.800] Server  LOG      ✓ Compiled in 110ms
-[00:48:47.266] Server  LOG      ✓ Compiled in 130ms
-[00:48:47.364] Browser ERROR   uncaughtError: ReferenceError: InsightsDashboard is not defined
-[00:48:48.159] Browser ERROR   uncaughtError: ReferenceError: InsightsDashboard is not defined
-[00:48:48.811] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:48:48.812] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:48:48.840] Server  LOG      ✓ Compiled in 33ms
-[00:48:48.962] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804738851}
-[00:48:49.321] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:48:49.440] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:48:49.440] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:48:49.440] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804739371}
-[00:48:49.936] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:48:51.166] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
-
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
-
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
-
-%s%s https://react.dev/link/hydration-mismatch 
-
-  ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <script>
-                      <RootLayout>
-                        <html
-                          lang="en"
--                         data-phia-extension-fonts-loaded="true"
-                        >
-                  ...
-
-[00:48:51.166] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:48:51.166] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:48:51.166] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804740116}
-[00:49:10.357] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:10.358] Browser ERROR   uncaughtError: ReferenceError: DetailPageLayout is not defined
-[00:49:12.299] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:12.433] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:49:12.434] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:49:12.434] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804762366}
-[00:49:14.140] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:14.244] Browser ERROR   uncaughtError: ReferenceError: DetailPageLayout is not defined
-[00:49:15.032] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:15.164] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:49:15.164] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:49:15.164] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804765097}
-[00:49:25.500] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:25.604] Browser ERROR   uncaughtError: ReferenceError: DetailPageLayout is not defined
-[00:49:32.954] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:49:33.010] Server  LOG      ✓ Compiled in 118ms
-[00:49:33.182] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[00:49:33.249] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:33.355] Browser ERROR   uncaughtError: ReferenceError: DetailPageLayout is not defined
-[00:49:33.538] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:49:33.538] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:49:33.578] Server  LOG      ✓ Compiled in 69ms
-[00:49:33.851] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:33.959] Browser ERROR   uncaughtError: ReferenceError: DetailPageLayout is not defined
-[00:49:34.288] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:35.164] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
-
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
-
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
-
-%s%s https://react.dev/link/hydration-mismatch 
-
-  ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <script>
-                      <RootLayout>
-                        <html
-                          lang="en"
--                         data-phia-extension-fonts-loaded="true"
-                        >
-                  ...
-
-[00:49:35.164] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:49:35.164] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:49:35.164] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804784390}
-[00:49:41.328] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:49:41.477] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:49:41.477] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:49:41.477] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804791409}
-[00:50:12.694] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:50:12.819] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:50:12.819] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/insights","route":"/insights"}
-[00:50:12.819] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804822752}
-[00:50:25.448] Server  LOG      ✓ Compiled in 76ms
-[00:50:37.819] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:50:37.957] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:50:37.957] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/insights","route":"/insights"}
-[00:50:37.957] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804847892}
-[00:50:51.320] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:50:51.452] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:50:51.452] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:50:51.452] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804861386}
-[00:51:24.916] Server  LOG      ✓ Compiled in 74ms
-[00:51:25.685] Server  LOG      ✓ Compiled in 63ms
-[00:51:29.048] Server  LOG      ✓ Compiled in 132ms
-[00:51:31.869] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804901794}
-[00:51:34.553] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804904471}
-[00:51:35.329] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804905255}
-[00:51:39.529] Server  LOG      ✓ Compiled in 68ms
-[00:51:53.908] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804923830}
-[00:52:03.412] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804933333}
-[00:52:37.690] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804967591}
-[00:52:43.914] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804973819}
-[00:52:47.970] Server  LOG      ✓ Compiled in 125ms
-[00:52:48.033] Browser ERROR   uncaughtError: ReferenceError: InsightsDashboard is not defined
-[00:52:49.656] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:52:49.745] Server  LOG      ✓ Compiled in 54ms
-[00:52:49.789] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764804979678}
-[00:52:49.789] Browser ERROR   uncaughtError: ReferenceError: InsightsDashboard is not defined
-[00:52:49.930] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:52:50.038] Browser ERROR   uncaughtError: ReferenceError: InsightsDashboard is not defined
-[00:52:52.772] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:52:52.782] Server  LOG      ✓ Compiled in 158ms
-[00:52:53.016] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:52:53.158] Browser ERROR   uncaughtError: ReferenceError: Lightbulb is not defined
-[00:53:07.190] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:53:07.230] Server  LOG      ✓ Compiled in 77ms
-[00:53:07.328] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:53:07.443] Browser ERROR   uncaughtError: ReferenceError: Lightbulb is not defined
-[00:53:09.549] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:53:09.578] Server  LOG      ✓ Compiled in 42ms
-[00:53:09.748] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:53:10.159] Browser ERROR   uncaughtError: ReferenceError: Lightbulb is not defined
-[00:53:15.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:53:15.780] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:53:15.780] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:53:15.780] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805005695}
-[00:53:21.253] Server  LOG      ✓ Compiled in 56ms
-[00:53:22.748] Server  LOG      ✓ Compiled in 74ms
-[00:53:24.277] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-1 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-1","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805014187}
-[00:53:24.905] Server  LOG      ✓ Compiled in 81ms
-[00:54:00.250] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805050150}
-[00:54:00.990] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805050893}
-[00:55:34.130] Server  LOG      ✓ Compiled in 150ms
-[00:56:29.410] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805199303}
-[00:56:39.514] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805209416}
-[00:56:59.136] Server  LOG      ✓ Compiled in 171ms
-[00:57:28.843] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805258742}
-[00:57:52.635] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805282551}
-[00:57:53.066] Server  LOG      ✓ Compiled in 195ms
-[00:57:53.595] Server  LOG      ✓ Compiled in 41ms
-[00:57:54.977] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805284879}
-[00:58:39.731] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805329632}
-[00:58:59.419] Server  LOG      ✓ Compiled in 91ms
-[00:59:00.491] Server  LOG      ✓ Compiled in 29ms
-[00:59:01.591] Server  LOG      ✓ Compiled in 59ms
-[00:59:08.402] Server  LOG      ✓ Compiled in 70ms
-[00:59:11.989] Server  LOG      ✓ Compiled in 113ms
-[00:59:34.019] Server  LOG      ✓ Compiled in 75ms
-[01:00:25.323] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805435228}
-[01:00:26.210] Server  LOG      ✓ Compiled in 54ms
-[01:00:27.461] Server  LOG      ✓ Compiled in 53ms
-[01:00:28.617] Server  LOG      ✓ Compiled in 52ms
-[01:00:29.897] Server  LOG      ✓ Compiled in 78ms
-[01:00:31.522] Server  LOG      ✓ Compiled in 150ms
-[01:00:34.369] Server  LOG      ✓ Compiled in 60ms
-[01:00:38.111] Server  LOG      ✓ Compiled in 68ms
-[01:00:39.955] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805449872}
-[01:00:41.625] Server  LOG      ✓ Compiled in 53ms
-[01:00:42.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805452676}
-[01:00:42.846] Server  LOG      ✓ Compiled in 54ms
-[01:00:42.953] Browser ERROR   ./components/dashboard/enhanced-insights-dashboard.tsx:501:7
+[00:00:04.466] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:04.466] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:04.466] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808105252}
+[00:00:46.649] Server  LOG      ✓ Compiled in 112ms
+[00:00:51.474] Server  LOG      ✓ Compiled in 52ms
+[00:01:03.707] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:03.841] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:03.841] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:01:03.841] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808165462}
+[00:01:34.402] Server  LOG      ✓ Compiled in 50ms
+[00:01:35.263] Server  LOG      ✓ Compiled in 39ms
+[00:01:35.778] Server  LOG      ✓ Compiled in 40ms
+[00:01:47.097] Server  ERROR    ⨯ ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  499 |         </div>
-  500 |       )}
-> 501 |     </>
-      |       ^
-  502 |   )
-  503 | }
-  504 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expression expected
+Expected '}', got '<eof>'
 
-Import traces:
-  Client Component Browser:
-    ./components/dashboard/enhanced-insights-dashboard.tsx [Client Component Browser]
-    ./components/dashboard/insights-dashboard-view.tsx [Client Component Browser]
-    ./app/insights/page.tsx [Client Component Browser]
-    ./app/insights/page.tsx [Server Component]
 
-  Client Component SSR:
-    ./components/dashboard/enhanced-insights-dashboard.tsx [Client Component SSR]
-    ./components/dashboard/insights-dashboard-view.tsx [Client Component SSR]
-    ./app/insights/page.tsx [Client Component SSR]
-    ./app/insights/page.tsx [Server Component]
-[01:00:43.161] Browser ERROR   ./components/dashboard/enhanced-insights-dashboard.tsx:501:7
+[00:01:47.220] Browser ERROR   ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  499 |         </div>
-  500 |       )}
-> 501 |     </>
-      |       ^
-  502 |   )
-  503 | }
-  504 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expression expected
-
-Import traces:
-  Client Component Browser:
-    ./components/dashboard/enhanced-insights-dashboard.tsx [Client Component Browser]
-    ./components/dashboard/insights-dashboard-view.tsx [Client Component Browser]
-    ./app/insights/page.tsx [Client Component Browser]
-    ./app/insights/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./components/dashboard/enhanced-insights-dashboard.tsx [Client Component SSR]
-    ./components/dashboard/insights-dashboard-view.tsx [Client Component SSR]
-    ./app/insights/page.tsx [Client Component SSR]
-    ./app/insights/page.tsx [Server Component]
-[01:00:44.436] Server  LOG      ✓ Compiled in 31ms
-[01:00:46.228] Server  LOG      ✓ Compiled in 109ms
-[01:00:49.128] Server  LOG      ✓ Compiled in 98ms
-[01:00:50.816] Server  LOG      ✓ Compiled in 107ms
-[01:01:01.549] Server  LOG      ✓ Compiled in 201ms
-[01:01:09.265] Server  LOG      ✓ Compiled in 40ms
-[01:01:10.105] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805480019}
-[01:01:13.955] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805483857}
-[01:01:14.655] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805484572}
-[01:01:15.851] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805485754}
-[01:01:20.035] Server  LOG      ✓ Compiled in 116ms
-[01:01:24.931] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805494848}
-[01:01:26.122] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805496039}
-[01:01:27.443] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805497346}
-[01:01:30.324] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805500215}
-[01:01:34.334] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805504241}
-[01:01:41.208] Server  LOG      ✓ Compiled in 72ms
-[01:01:46.956] Server  LOG      ✓ Compiled in 38ms
-[01:01:49.336] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805519233}
-[01:01:50.623] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805520542}
-[01:01:53.332] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805523236}
-[01:01:57.076] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805526994}
-[01:01:57.854] Server  LOG      ✓ Compiled in 147ms
-[01:02:02.464] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805532364}
-[01:02:03.195] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/success-rate color: rgb(120, 120, 120) color: inherit {"dp":"/success-rate","o":"http://localhost:3000/success-rate","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805533113}
-[01:02:06.995] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805536898}
-[01:02:07.777] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805537511}
-[01:02:11.327] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805541231}
-[01:02:12.042] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/flowers color: rgb(120, 120, 120) color: inherit {"dp":"/flowers","o":"http://localhost:3000/flowers","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805541960}
-[01:02:28.330] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805558227}
-[01:02:32.166] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805562084}
-[01:02:33.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805563596}
-[01:02:34.570] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-1 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-1","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805564488}
-[01:02:41.552] Server  LOG      ✓ Compiled in 158ms
-[01:02:46.072] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805575976}
-[01:02:48.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-1 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-1","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805578094}
-[01:02:49.203] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805579112}
-[01:02:51.086] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-2 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805581003}
-[01:02:51.408] Server  LOG      ✓ Compiled in 171ms
-[01:02:52.071] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805581971}
-[01:02:55.022] Browser LOG     [v0] PerformancePage rendering
-[01:02:55.022] Browser LOG     [v0] PerformancePage rendering
-[01:02:55.022] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805584940}
-[01:03:17.062] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805606965}
-[01:03:18.349] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805608266}
-[01:03:18.628] Server  LOG      ✓ Compiled in 48ms
-[01:03:19.940] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805609846}
-[01:03:20.546] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/flowers color: rgb(120, 120, 120) color: inherit {"dp":"/flowers","o":"http://localhost:3000/flowers","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805610464}
-[01:03:21.551] Server  LOG      ✓ Compiled in 123ms
-[01:03:24.082] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805613988}
-[01:03:25.621] Browser LOG     [v0] PerformancePage rendering
-[01:03:25.621] Browser LOG     [v0] PerformancePage rendering
-[01:03:25.621] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805615538}
-[01:03:28.487] Server  LOG      ✓ Compiled in 38ms
-[01:03:28.565] Browser LOG     [v0] PerformancePage rendering
-[01:03:28.565] Browser LOG     [v0] PerformancePage rendering
-[01:05:06.294] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805716199}
-[01:05:07.730] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805717632}
-[01:05:09.771] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805719674}
-[01:06:28.719] Server  LOG      ✓ Compiled in 93ms
-[01:06:29.328] Server  LOG      ✓ Compiled in 32ms
-[01:06:30.548] Server  LOG      ✓ Compiled in 59ms
-[01:06:33.545] Server  LOG      ✓ Compiled in 268ms
-[01:06:38.325] Server  LOG      ✓ Compiled in 146ms
-[01:06:42.523] Server  LOG      ✓ Compiled in 114ms
-[01:06:43.539] Server  LOG      ✓ Compiled in 24ms
-[01:06:52.755] Server  LOG      ✓ Compiled in 160ms
-[01:07:01.626] Server  LOG      ✓ Compiled in 162ms
-[01:07:02.754] Server  LOG      ✓ Compiled in 30ms
-[01:07:03.717] Server  LOG      ✓ Compiled in 106ms
-[01:07:48.271] Server  LOG      ✓ Compiled in 185ms
-[01:07:49.214] Server  LOG      ✓ Compiled in 73ms
-[01:07:49.873] Browser ERROR   ./app/flowers/page.tsx:166:14
+Expected '}', got '<eof>'
+[00:01:47.464] Browser ERROR   ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  164 |                 </div>
-  165 |               </div>
-> 166 |             ))}
-      |              ^
-  167 |           </div>
-  168 |         </div>
-  169 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expected '</', got ')'
-[01:07:50.161] Browser ERROR   ./app/flowers/page.tsx:166:14
+Expected '}', got '<eof>'
+[00:01:47.698] Browser ERROR   ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  164 |                 </div>
-  165 |               </div>
-> 166 |             ))}
-      |              ^
-  167 |           </div>
-  168 |         </div>
-  169 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expected '</', got ')'
-[01:07:54.597] Browser ERROR   ./app/flowers/page.tsx:182:14
+Expected '}', got '<eof>'
+[00:01:47.698] Browser ERROR   ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  180 |                 </div>
-  181 |               </div>
-> 182 |             ))}
-      |              ^
-  183 |           </div>
-  184 |         </div>
-  185 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expected '</', got ')'
-[01:07:55.161] Browser ERROR   ./app/flowers/page.tsx:182:14
+Expected '}', got '<eof>'
+[00:01:47.792] Browser ERROR   ./app/insights/page.tsx:47:4
 Parsing ecmascript source code failed
-  180 |                 </div>
-  181 |               </div>
-> 182 |             ))}
-      |              ^
-  183 |           </div>
-  184 |         </div>
-  185 |
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-Expected '</', got ')'
-[01:07:55.616] Server  LOG      ✓ Compiled in 32ms
-[01:07:58.671] Server  LOG      ✓ Compiled in 32ms
-[01:08:00.419] Server  LOG      ✓ Compiled in 28ms
-[01:08:03.555] Server  LOG      ✓ Compiled in 46ms
-[01:08:10.655] Server  LOG      ✓ Compiled in 44ms
-[01:08:25.178] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[01:08:37.791] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[01:08:37.811] Server  LOG      ✓ Compiled in 68ms
-[01:08:38.006] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[01:08:38.094] Server  ERROR    ⨯ ReferenceError: React is not defined
-[01:08:38.212] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:08:38.329] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[01:08:41.132] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:08:41.280] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:08:41.280] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:08:41.280] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805931199}
-[01:08:42.934] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[01:08:48.147] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:08:48.280] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:08:48.280] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:08:48.280] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805938201}
-[01:08:49.285] Browser ERROR   uncaughtError: ReferenceError: React is not defined
-[01:08:55.846] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:08:55.984] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:08:55.984] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:08:55.984] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805945905}
-[01:09:10.501] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/missed-windows color: rgb(120, 120, 120) color: inherit {"dp":"/missed-windows","o":"http://localhost:3000/missed-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805960421}
-[01:09:14.699] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805964600}
-[01:09:18.521] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-3 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-3","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805968441}
-[01:09:32.812] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805982713}
-[01:09:34.572] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805984481}
-[01:09:42.817] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764805992721}
-[01:09:43.673] Server  LOG      ✓ Compiled in 96ms
-[01:09:46.123] Server  LOG      ✓ Compiled in 32ms
-[01:09:48.014] Server  LOG      ✓ Compiled in 33ms
-[01:09:49.624] Server  LOG      ✓ Compiled in 45ms
-[01:09:51.226] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806001147}
-[01:09:53.605] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:09:53.754] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+Expected '}', got '<eof>'
+[00:01:47.802] Server  ERROR    ⨯ ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+Expected '}', got '<eof>'
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-https://react.dev/link/hydration-mismatch
+[00:01:47.932] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <InnerLayoutRouter url="/zone/zone-4" tree={[...]} params={{slug:"zone-4"}} cacheNode={{lazyData:null, ...}} ...>
-      <SegmentViewNode type="page" pagePath="zone/[slug...">
-        <SegmentTrieNode>
-        <ZoneDetailPage>
-          <DetailPageLayout title="Zone 4" dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div>
-                    <div>
-                    <FlowerMapViewer zoneName="Zone 4">
-                      <div className="border bor...">
-                        <div className="mb-4">
-                          <div className="flex items...">
-                            <div>
-                            <div className="flex items...">
-                              <span>
-                              <span>
-                              <span>
-+                               11
--                               10
-                                ...
-                        ...
-                    ...
-      ...
+Expected '}', got '<eof>'
 
-[01:09:53.754] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:09:53.754] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:53.754] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:53.754] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806003675}
-[01:09:53.754] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806003675}
-[01:09:54.583] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:09:54.585] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+[00:01:47.984] Server  LOG      ✓ Compiled in 74ms
+[00:01:48.086] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Expected '}', got '<eof>'
+[00:01:48.086] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-https://react.dev/link/hydration-mismatch
+Expected '}', got '<eof>'
+[00:01:48.548] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <InnerLayoutRouter url="/zone/zone-4" tree={[...]} params={{slug:"zone-4"}} cacheNode={{lazyData:null, ...}} ...>
-      <SegmentViewNode type="page" pagePath="zone/[slug...">
-        <SegmentTrieNode>
-        <ZoneDetailPage>
-          <DetailPageLayout title="Zone 4" dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div>
-                    <div>
-                    <FlowerMapViewer zoneName="Zone 4">
-                      <div className="border bor...">
-                        <div className="mb-4">
-                          <div className="flex items...">
-                            <div>
-                            <div className="flex items...">
-                              <span>
-                              <span>
-                              <span>
-+                               9
--                               10
-                                ...
-                        ...
-                    ...
-      ...
+Expected '}', got '<eof>'
+[00:01:48.552] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-[01:09:54.693] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:09:54.693] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:54.693] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:54.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806004613}
-[01:09:54.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806004613}
-[01:09:55.203] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:09:55.319] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:09:55.319] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/active-windows","route":"/active-windows"}
-[01:09:55.319] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/active-windows color: rgb(120, 120, 120) color: inherit {"dp":"/active-windows","o":"http://localhost:3000/active-windows","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806005239}
-[01:09:57.064] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:09:57.202] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+Expected '}', got '<eof>'
+[00:01:48.552] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+Expected '}', got '<eof>'
+[00:01:48.552] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Expected '}', got '<eof>'
+[00:01:48.552] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-https://react.dev/link/hydration-mismatch
+Expected '}', got '<eof>'
+[00:01:49.837] Server  ERROR    ⨯ ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <InnerLayoutRouter url="/zone/zone-4" tree={[...]} params={{slug:"zone-4"}} cacheNode={{lazyData:null, ...}} ...>
-      <SegmentViewNode type="page" pagePath="zone/[slug...">
-        <SegmentTrieNode>
-        <ZoneDetailPage>
-          <DetailPageLayout title="Zone 4" dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div>
-                    <div>
-                    <FlowerMapViewer zoneName="Zone 4">
-                      <div className="border bor...">
-                        <div className="mb-4">
-                          <div className="flex items...">
-                            <div>
-                            <div className="flex items...">
-                              <span>
-                              <span>
-                              <span>
-+                               10
--                               11
-                                ...
-                        ...
-                    ...
-      ...
+Expected '}', got '<eof>'
 
-[01:09:57.202] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:09:57.202] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:57.202] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:57.202] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806007122}
-[01:09:57.202] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806007122}
-[01:09:59.167] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:09:59.317] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+[00:01:49.972] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Expected '}', got '<eof>'
 
-https://react.dev/link/hydration-mismatch
 
-  ...
-    <InnerLayoutRouter url="/zone/zone-4" tree={[...]} params={{slug:"zone-4"}} cacheNode={{lazyData:null, ...}} ...>
-      <SegmentViewNode type="page" pagePath="zone/[slug...">
-        <SegmentTrieNode>
-        <ZoneDetailPage>
-          <DetailPageLayout title="Zone 4" dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div>
-                    <div>
-                    <FlowerMapViewer zoneName="Zone 4">
-                      <div className="border bor...">
-                        <div className="mb-4">
-                          <div className="flex items...">
-                            <div>
-                            <div className="flex items...">
-                              <span>
-                              <span>
-                              <span>
-+                               9
--                               10
-                                ...
-                        ...
-                    ...
-      ...
+[00:01:50.106] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-[01:09:59.318] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:09:59.318] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:59.318] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:09:59.318] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806009237}
-[01:09:59.318] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806009237}
-[01:09:59.970] Server  LOG     [v0] PerformancePage rendering
-[01:10:00.074] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:10:00.074] Browser LOG     [v0] PerformancePage rendering
-[01:10:00.074] Browser LOG     [v0] PerformancePage rendering
-[01:10:00.197] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+Expected '}', got '<eof>'
+[00:01:50.106] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+Expected '}', got '<eof>'
+[00:01:50.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Expected '}', got '<eof>'
+[00:01:50.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-%s%s https://react.dev/link/hydration-mismatch 
+Expected '}', got '<eof>'
+[00:01:51.035] Server  LOG      ✓ Compiled in 38ms
+[00:01:51.138] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <SegmentViewNode type="page" pagePath="performanc...">
-      <SegmentTrieNode>
-      <ClientPageRoot Component={function PerformancePage} serverProvidedParams={{...}}>
-        <PerformancePage params={Promise} searchParams={Promise}>
-          <DetailPageLayout title="Pollinatio..." dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div className="border bor...">
-                      <div className="relative h-96">
-                        <div>
-                        <div className="ml-12 h-fu...">
-                          <div>
-                          <svg width="100%" height="100%" viewBox="0 0 800 300" preserveAspectRatio="none" ...>
-                            <g>
-                              <path
-+                               d="M 0 72.78018587862763 L 126.66666666666666 67.85477658421993 L 253.33333333333331 5..."
--                               d="M 0 76.46880686112078 L 126.66666666666666 71.4721069348688 L 253.33333333333331 66..."
-                                fill="none"
-                                stroke="#458C34"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={72.78018587862763}
--                               cy="76.46880686112078"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={67.85477658421993}
--                               cy="71.4721069348688"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={56.54758995697961}
--                               cy="66.21379319980701"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={51.59562366258098}
--                               cy="60.04653533958859"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={46.17052080230178}
--                               cy="54.47130331516743"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={55.82847153879712}
--                               cy="54.72555285168275"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={55.62794978294423}
--                               cy="44.64032743178285"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 157.15385176478566 L 126.66666666666666 152.15948016979831 L 253.33333333333331..."
--                               d="M 0 153.59272800610756 L 126.66666666666666 146.4447874175866 L 253.33333333333331 ..."
-                                fill="none"
-                                stroke="#f59e0b"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={157.15385176478566}
--                               cy="153.59272800610756"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={152.15948016979831}
--                               cy="146.4447874175866"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={155.59211444825985}
--                               cy="151.03666220963783"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={152.00649217643502}
--                               cy="148.6591394225452"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={149.05967672560269}
--                               cy="139.98063089935246"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={142.62701185780895}
--                               cy="144.66176154819766"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={135.35645445230455}
--                               cy="141.179653161793"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 100.10586564914513 L 126.66666666666666 92.87767807910501 L 253.33333333333331 ..."
--                               d="M 0 95.47198690563707 L 126.66666666666666 88.29298193860558 L 253.33333333333331 8..."
-                                fill="none"
-                                stroke="#3b82f6"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={100.10586564914513}
--                               cy="95.47198690563707"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={92.87767807910501}
--                               cy="88.29298193860558"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={89.50432527871178}
--                               cy="81.87972231563347"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={79.42309412288245}
--                               cy="76.01866343832202"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={71.5940948632097}
--                               cy="77.81363725304527"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={73.53360067725711}
--                               cy="68.50009867413863"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={67.00425001914118}
--                               cy="66.14762451970617"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 45.884449179933455 L 126.66666666666666 43.9379243695094 L 253.33333333333331 3..."
--                               d="M 0 47.747424739928505 L 126.66666666666666 43.0538624539783 L 253.33333333333331 4..."
-                                fill="none"
-                                stroke="#8b5cf6"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={45.884449179933455}
--                               cy="47.747424739928505"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={43.9379243695094}
--                               cy="43.0538624539783"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={39.48790197206199}
--                               cy="44.40117979451671"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={38.773690029199}
--                               cy="36.08876914261364"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={33.809765948593}
--                               cy="35.42209836540462"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={36.85515598637903}
--                               cy="37.036954083905556"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={33.74886092743074}
--                               cy="33.46309005978162"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 165.03810873441213 L 126.66666666666666 148.6858573257437 L 253.33333333333331 ..."
--                               d="M 0 175.00613820323443 L 126.66666666666666 163.34206597050485 L 253.33333333333331..."
-                                fill="none"
-                                stroke="#ef4444"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={165.03810873441213}
--                               cy="175.00613820323443"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={148.6858573257437}
--                               cy="163.34206597050485"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={154.04188395711014}
--                               cy="151.83972703142635"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={149.390621963569}
--                               cy="147.3559305808795"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={140.1439756377047}
--                               cy="139.19524215650353"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={151.24581979411562}
--                               cy="145.92319172102754"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={148.6722109796637}
--                               cy="149.00481815448364"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                      ...
-                    ...
-    ...
+Expected '}', got '<eof>'
+[00:01:51.465] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-[01:10:00.197] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:10:00.197] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/performance","route":"/performance"}
-[01:10:00.197] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806010117}
-[01:10:02.002] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:10:02.151] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+Expected '}', got '<eof>'
+[00:01:57.401] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
+Expected '}', got '<eof>'
+[00:01:57.463] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+Expected '}', got '<eof>'
+[00:01:57.968] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-https://react.dev/link/hydration-mismatch
+Expected '}', got '<eof>'
+[00:01:58.463] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <InnerLayoutRouter url="/zone/zone-4" tree={[...]} params={{slug:"zone-4"}} cacheNode={{lazyData:null, ...}} ...>
-      <SegmentViewNode type="page" pagePath="zone/[slug...">
-        <SegmentTrieNode>
-        <ZoneDetailPage>
-          <DetailPageLayout title="Zone 4" dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div>
-                    <div>
-                    <FlowerMapViewer zoneName="Zone 4">
-                      <div className="border bor...">
-                        <div className="mb-4">
-                          <div className="flex items...">
-                            <div>
-                            <div className="flex items...">
-                              <span>
-                              <span>
-                              <span>
-+                               11
--                               9
-                                ...
-                        ...
-                    ...
-      ...
+Expected '}', got '<eof>'
+[00:02:03.761] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-[01:10:02.151] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:10:02.151] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:10:02.151] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zone/zone-4","route":"/zone/[slug]"}
-[01:10:02.151] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806012072}
-[01:10:02.151] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806012073}
-[01:10:27.465] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806037368}
-[01:10:30.716] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806040627}
-[01:10:32.658] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806042566}
-[01:10:36.142] Server  LOG      ✓ Compiled in 46ms
-[01:10:37.859] Server  LOG      ✓ Compiled in 86ms
-[01:10:39.947] Server  LOG      ✓ Compiled in 128ms
-[01:10:41.786] Server  LOG      ✓ Compiled in 56ms
-[01:10:44.664] Server  LOG      ✓ Compiled in 82ms
-[01:10:48.357] Server  LOG      ✓ Compiled in 47ms
-[01:10:52.165] Server  LOG      ✓ Compiled in 89ms
-[01:10:55.707] Server  LOG      ✓ Compiled in 34ms
-[01:10:57.166] Server  LOG      ✓ Compiled in 36ms
-[01:10:58.820] Server  LOG      ✓ Compiled in 54ms
-[01:11:00.163] Server  LOG      ✓ Compiled in 39ms
-[01:11:01.693] Server  LOG      ✓ Compiled in 51ms
-[01:11:03.252] Server  LOG      ✓ Compiled in 61ms
-[01:11:04.746] Server  LOG      ✓ Compiled in 41ms
-[01:11:06.075] Server  LOG      ✓ Compiled in 185ms
-[01:11:09.485] Server  LOG      ✓ Compiled in 27ms
-[01:11:14.325] Server  LOG      ✓ Compiled in 23ms
-[01:11:17.167] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zone/zone-4 color: rgb(120, 120, 120) color: inherit {"dp":"/zone/[slug]","o":"http://localhost:3000/zone/zone-4","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806087087}
-[01:11:19.886] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806089792}
-[01:11:22.071] Server  LOG      ✓ Compiled in 67ms
-[01:11:23.635] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806093538}
-[01:11:23.636] Server  LOG      ✓ Compiled in 41ms
-[01:11:26.311] Server  LOG      ✓ Compiled in 32ms
-[01:11:27.001] Server  LOG      ✓ Compiled in 45ms
-[01:11:27.677] Server  LOG      ✓ Compiled in 36ms
-[01:11:28.136] Server  LOG      ✓ Compiled in 26ms
-[01:12:10.525] Server  LOG      ✓ Compiled in 66ms
-[01:12:21.806] Server  LOG     [v0] PerformancePage rendering
-[01:12:21.953] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:12:21.953] Browser LOG     [v0] PerformancePage rendering
-[01:12:21.953] Browser LOG     [v0] PerformancePage rendering
-[01:12:22.078] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+Expected '}', got '<eof>'
 
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
 
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+[00:02:03.913] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-%s%s https://react.dev/link/hydration-mismatch 
+Expected '}', got '<eof>'
+[00:02:03.913] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-  ...
-    <SegmentViewNode type="page" pagePath="performanc...">
-      <SegmentTrieNode>
-      <ClientPageRoot Component={function PerformancePage} serverProvidedParams={{...}}>
-        <PerformancePage params={Promise} searchParams={Promise}>
-          <DetailPageLayout title="Pollinatio..." dateRange="06 May 202..." breadcrumbs={[...]}>
-            <div className="min-h-scre...">
-              <header>
-              <main className="max-w-[160...">
-                <div className="bg-white r...">
-                  <nav>
-                  <div>
-                  <h1>
-                  <div className="space-y-8">
-                    <div>
-                    <div className="border bor...">
-                      <div className="relative h-96">
-                        <div>
-                        <div className="ml-12 h-fu...">
-                          <div>
-                          <svg width="100%" height="100%" viewBox="0 0 800 300" preserveAspectRatio="none" ...>
-                            <g>
-                              <path
-+                               d="M 0 71.68957715916687 L 126.66666666666666 62.72214652659915 L 253.33333333333331 5..."
--                               d="M 0 72.48644872639983 L 126.66666666666666 66.83108212978303 L 253.33333333333331 6..."
-                                fill="none"
-                                stroke="#458C34"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={71.68957715916687}
--                               cy="72.48644872639983"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={62.72214652659915}
--                               cy="66.83108212978303"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={56.20941767321227}
--                               cy="60.67564664801563"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={54.15942333633629}
--                               cy="61.08399524588029"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={54.32385953716957}
--                               cy="46.47832587259143"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={44.498507502506726}
--                               cy="49.32853905050902"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={55.184471505937324}
--                               cy="54.6731328721246"
-                                r="3"
-                                fill="#458C34"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 163.31787280537986 L 126.66666666666666 150.5794645066788 L 253.33333333333331 ..."
--                               d="M 0 163.77274156567654 L 126.66666666666666 157.29306988988304 L 253.33333333333331..."
-                                fill="none"
-                                stroke="#f59e0b"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={163.31787280537986}
--                               cy="163.77274156567654"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={150.5794645066788}
--                               cy="157.29306988988304"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={142.74677872760964}
--                               cy="148.185314444975"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={151.86981582797085}
--                               cy="143.3327783994929"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={143.7168442461791}
--                               cy="138.44462322080102"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={135.7365424934638}
--                               cy="142.1995462822481"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={133.82564261403064}
--                               cy="145.13401237999574"
-                                r="3"
-                                fill="#f59e0b"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 97.3565676852383 L 126.66666666666666 90.51946954296727 L 253.33333333333331 84..."
--                               d="M 0 98.07428712664554 L 126.66666666666666 90.89808781594996 L 253.33333333333331 8..."
-                                fill="none"
-                                stroke="#3b82f6"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={97.3565676852383}
--                               cy="98.07428712664554"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={90.51946954296727}
--                               cy="90.89808781594996"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={84.89514353797875}
--                               cy="81.36004030995417"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={82.06306171601503}
--                               cy="74.95166477733522"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={79.50456533188552}
--                               cy="78.73922300243674"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={69.54676807283843}
--                               cy="75.79122023596585"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={66.96148451890579}
--                               cy="72.61403171607239"
-                                r="3"
-                                fill="#3b82f6"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 43.478794405115735 L 126.66666666666666 45.08961128902453 L 253.33333333333331 ..."
--                               d="M 0 46.00283605642963 L 126.66666666666666 42.36437758267613 L 253.33333333333331 3..."
-                                fill="none"
-                                stroke="#8b5cf6"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={43.478794405115735}
--                               cy="46.00283605642963"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={45.08961128902453}
--                               cy="42.36437758267613"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={41.82152395157007}
--                               cy="38.74841337239184"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={38.39002255075471}
--                               cy="35.66343563822227"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={38.00488941830375}
--                               cy="37.28813228798791"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={32.31900333750204}
--                               cy="35.035899219046655"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={33.80560018892038}
--                               cy="34.001433784548965"
-                                r="3"
-                                fill="#8b5cf6"
-                                className="hover:r-4 transition-all"
-                              >
-                            <g>
-                              <path
-+                               d="M 0 163.69274719090356 L 126.66666666666666 163.82193406454613 L 253.33333333333331..."
--                               d="M 0 171.8737210647802 L 126.66666666666666 167.2152532589781 L 253.33333333333331 1..."
-                                fill="none"
-                                stroke="#ef4444"
-                                strokeWidth="2.5"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="hover:opacity-80 transition-opacity"
-                              >
-                              <circle
-                                cx={0}
-+                               cy={163.69274719090356}
--                               cy="171.8737210647802"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={126.66666666666666}
-+                               cy={163.82193406454613}
--                               cy="167.2152532589781"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={253.33333333333331}
-+                               cy={145.4626508940966}
--                               cy="146.7368471017479"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={380}
-+                               cy={144.07393606176396}
--                               cy="137.8889996794532"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={506.66666666666663}
-+                               cy={148.09291665977065}
--                               cy="139.41234288880156"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={633.3333333333334}
-+                               cy={140.43290096250428}
--                               cy="135.49893077076922"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                              <circle
-                                cx={760}
-+                               cy={154.8386042410591}
--                               cy="143.7502378564572"
-                                r="3"
-                                fill="#ef4444"
-                                className="hover:r-4 transition-all"
-                              >
-                      ...
-                    ...
-    ...
+Expected '}', got '<eof>'
+[00:02:04.466] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
 
-[01:12:22.078] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:12:22.078] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/performance","route":"/performance"}
-[01:12:22.078] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/performance color: rgb(120, 120, 120) color: inherit {"dp":"/performance","o":"http://localhost:3000/performance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806151998}
-[01:12:27.360] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806157261}
-[01:12:29.439] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806159348}
-[01:12:29.557] Server  LOG      ✓ Compiled in 59ms
-[01:12:30.302] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806160208}
-[01:12:31.041] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806160949}
-[01:12:31.860] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806161770}
-[01:12:32.913] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806162820}
-[01:12:33.960] Server  LOG      ✓ Compiled in 50ms
-[01:12:38.528] Server  LOG      ✓ Compiled in 55ms
-[01:12:42.731] Server  LOG      ✓ Compiled in 42ms
-[01:12:44.433] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764806174345}
+Expected '}', got '<eof>'
+[00:02:04.466] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:04.566] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+
+
+[00:02:04.704] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:04.704] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:05.504] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+
+
+[00:02:05.639] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:05.639] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:06.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:06.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:06.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:06.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:14.962] Browser ERROR   uncaughtError: Error: ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+
+
+[00:02:15.105] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:15.105] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:15.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:15.464] Browser ERROR   ./app/insights/page.tsx:47:4
+Parsing ecmascript source code failed
+  45 |       handleSignOut={handleSignOut} 
+  46 |     />
+> 47 |   )
+     |    ^
+  48 |
+
+Expected '}', got '<eof>'
+[00:02:18.016] Server  LOG      ✓ Compiled in 121ms
+[00:02:18.199] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:18.332] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:18.332] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:18.332] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808239954}
+[00:02:39.091] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/insights color: rgb(120, 120, 120) color: inherit {"dp":"/insights","o":"http://localhost:3000/insights","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808260695}
+[00:02:42.212] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764808263820}

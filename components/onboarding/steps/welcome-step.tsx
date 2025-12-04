@@ -41,7 +41,7 @@ export default function WelcomeStep({ onNext, isFirstStep }: WelcomeStepProps) {
       {/* Button */}
       <button
         onClick={onNext}
-        className="bg-black text-white px-12 py-3 rounded-full font-semibold hover:bg-gray-800 transition"
+        className="bg-[#113B07] text-white px-12 py-3 rounded-full font-semibold hover:bg-[#0e3006] transition"
       >
         Get Started
       </button>

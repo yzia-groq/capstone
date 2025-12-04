@@ -40,12 +40,12 @@ export default function ZoneSelectionStep({ onNext, onBack, zoneCount }: ZoneSel
       <p className="text-center text-gray-600 mb-12 max-w-md">How many zones of the greenhouse do you wish to track?</p>
 
       {/* Zone Grid */}
-      <div className="grid grid-cols-3 gap-4 mb-12">
+      <div className="grid grid-cols-3 gap-4 mb-12 w-full max-w-[calc(3*8rem+2*1rem)]">
         {zones.map((zone) => (
           <button
             key={zone}
             onClick={() => setSelected(zone)}
-            className={`w-20 h-20 rounded font-bold text-xl transition border ${
+            className={`w-32 h-20 rounded font-bold text-2xl transition border ${
               selected === zone
                 ? "border-[#113B07] bg-[#113B07] text-white"
                 : "border-gray-300 bg-white text-gray-900 hover:border-gray-400"
@@ -57,17 +57,17 @@ export default function ZoneSelectionStep({ onNext, onBack, zoneCount }: ZoneSel
       </div>
 
       {/* Actions */}
-      <div className="flex gap-4">
+      <div className="flex gap-4 w-full max-w-[calc(3*8rem+2*1rem)]">
         <button
           onClick={onBack}
-          className="px-8 py-3 rounded-full border-2 border-black text-black font-semibold hover:bg-gray-100 transition"
+          className="flex-[1] py-3 rounded-full border-2 border-black text-black font-semibold hover:bg-gray-100 transition"
         >
           Back
         </button>
         <button
           onClick={handleContinue}
           disabled={!selected}
-          className="px-20 py-3 rounded-lg bg-[#113B07] text-white font-semibold hover:bg-[#0f3306] transition disabled:opacity-50 disabled:cursor-not-allowed"
+          className="flex-[3] py-3 rounded-full bg-[#113B07] text-white font-semibold hover:bg-[#0f3306] transition disabled:opacity-50 disabled:cursor-not-allowed"
         >
           Continue
         </button>

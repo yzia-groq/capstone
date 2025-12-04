@@ -13,14 +13,28 @@ export default function Home() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    const savedConfig = localStorage.getItem("greenhouseConfig")
-    const savedComplete = localStorage.getItem("onboardingComplete")
+    const checkOnboardingStatus = () => {
+      const savedConfig = localStorage.getItem("greenhouseConfig")
+      const savedComplete = localStorage.getItem("onboardingComplete")
 
-    if (savedComplete === "true" && savedConfig) {
-      setGreenhouseConfig(JSON.parse(savedConfig))
-      setOnboardingComplete(true)
+      if (savedComplete === "true" && savedConfig) {
+        setGreenhouseConfig(JSON.parse(savedConfig))
+        setOnboardingComplete(true)
+      } else {
+        setOnboardingComplete(false)
+        setGreenhouseConfig(null)
+      }
+      setLoading(false)
     }
-    setLoading(false)
+
+    checkOnboardingStatus()
+    
+    // Listen for storage changes (in case of sign out from another tab)
+    window.addEventListener("storage", checkOnboardingStatus)
+    
+    return () => {
+      window.removeEventListener("storage", checkOnboardingStatus)
+    }
   }, [])
 
   const handleOnboardingComplete = (config: { zoneCount: number; zones: string[] }) => {
@@ -28,6 +42,16 @@ export default function Home() {
     setOnboardingComplete(true)
     localStorage.setItem("greenhouseConfig", JSON.stringify(config))
     localStorage.setItem("onboardingComplete", "true")
+  }
+
+  const handleSignOut = () => {
+    // Clear all localStorage data
+    localStorage.removeItem("greenhouseConfig")
+    localStorage.removeItem("onboardingComplete")
+    localStorage.removeItem("sidebarCollapsed")
+    // Update state to show onboarding
+    setOnboardingComplete(false)
+    setGreenhouseConfig(null)
   }
 
   if (loading) {
@@ -42,5 +66,5 @@ export default function Home() {
     return <OnboardingFlow onComplete={handleOnboardingComplete} />
   }
 
-  return <Dashboard config={greenhouseConfig} />
+  return <Dashboard config={greenhouseConfig} handleSignOut={handleSignOut} />
 }

@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Leaf } from "lucide-react"
+import { Leaf, LogOut, ChevronDown } from "lucide-react"
 import Sidebar from "./sidebar"
 import KPICards from "./kpi-cards"
 import GreenhouseMap from "./greenhouse-map"
@@ -16,10 +16,12 @@ interface DashboardConfig {
 
 interface DashboardProps {
   config: DashboardConfig | null
+  handleSignOut: () => void
 }
 
-export default function Dashboard({ config }: DashboardProps) {
+export default function Dashboard({ config, handleSignOut }: DashboardProps) {
   const [sidebarOpen, setSidebarOpen] = useState(true)
+  const [profileMenuOpen, setProfileMenuOpen] = useState(false)
 
   if (!config) {
     return <div>Loading...</div>
@@ -68,14 +70,42 @@ export default function Dashboard({ config }: DashboardProps) {
                   />
                 </svg>
               </button>
-              <div className="flex items-center gap-2 bg-primary/10 rounded-full px-3 py-2">
-                <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-sm">
-                  GH
-                </div>
-                <div className="text-sm">
-                  <p className="font-semibold text-gray-900">Greenhouse Manager</p>
-                  <p className="text-gray-600 text-xs">Tomato Production</p>
-                </div>
+              <div className="relative">
+                <button
+                  onClick={() => setProfileMenuOpen(!profileMenuOpen)}
+                  className="flex items-center gap-2 bg-primary/10 rounded-full px-3 py-2 hover:bg-primary/20 transition-colors"
+                >
+                  <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-sm">
+                    GH
+                  </div>
+                  <div className="text-sm text-left">
+                    <p className="font-semibold text-gray-900">Greenhouse Manager</p>
+                    <p className="text-gray-600 text-xs">Tomato Production</p>
+                  </div>
+                  <ChevronDown className={`w-4 h-4 text-gray-600 transition-transform ${profileMenuOpen ? "rotate-180" : ""}`} />
+                </button>
+                
+                {/* Dropdown Menu */}
+                {profileMenuOpen && (
+                  <>
+                    <div 
+                      className="fixed inset-0 z-10" 
+                      onClick={() => setProfileMenuOpen(false)}
+                    />
+                    <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 py-1 z-30">
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation()
+                          handleSignOut()
+                        }}
+                        className="w-full flex items-center gap-2 px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 transition-colors text-left"
+                      >
+                        <LogOut className="w-4 h-4" />
+                        Sign Out
+                      </button>
+                    </div>
+                  </>
+                )}
               </div>
             </div>
           </div>

@@ -168,7 +168,7 @@ export default function GreenhouseMap({ zoneCount, zones, highlightedZone }: Gre
   }
 
   return (
-    <div className="bg-white rounded-lg shadow p-6 border border-gray-200">
+    <div className="bg-white rounded-lg shadow p-6 border border-gray-200" style={{ overflow: 'visible' }}>
       <div className="flex items-center justify-between mb-6">
         <div>
           <h2 className="text-lg font-bold text-gray-900 mb-1">Greenhouse Zone Map</h2>
@@ -177,9 +177,9 @@ export default function GreenhouseMap({ zoneCount, zones, highlightedZone }: Gre
       </div>
 
       {/* Column layout - zones arranged vertically in columns */}
-      <div className="relative">
+      <div className="relative" style={{ overflow: 'visible' }}>
         {/* Zones in column layout with aisles */}
-        <div className="flex gap-3 items-stretch w-full">
+        <div className="flex gap-2 items-stretch w-full">
           {zoneData.map((zone, idx) => (
             <React.Fragment key={idx}>
               {/* Zone column */}
@@ -189,31 +189,31 @@ export default function GreenhouseMap({ zoneCount, zones, highlightedZone }: Gre
                 onMouseLeave={() => setHoveredZone(null)}
                 className={`flex-1 min-h-[300px] ${getZoneColor(
                   zone.pollinationRate,
-                )} rounded-lg p-4 cursor-pointer transition-all relative group ${
+                )} rounded-lg p-2 cursor-pointer transition-all relative group ${
                   hoveredZone === zone.name || highlightedZone === zone.name
-                    ? "ring-4 ring-gray-900 ring-offset-2 scale-105 z-10 shadow-2xl animate-pulse"
-                    : "hover:shadow-xl hover:scale-[1.02] hover:ring-2 hover:ring-white/30"
+                    ? "ring-4 ring-gray-900 ring-offset-2 z-50 shadow-2xl"
+                    : "hover:shadow-xl hover:ring-2 hover:ring-white/30"
                 }`}
-                style={{ minWidth: 0 }}
+                style={{ minWidth: 0, transform: hoveredZone === zone.name || highlightedZone === zone.name ? 'scale(1.03)' : 'scale(1)' }}
               >
                 {/* Zone label directly on tile */}
                 <div className="text-white">
-                  <div className="font-bold text-base mb-1">{zone.name}</div>
-                  <div className="text-xs opacity-90">{getStatusLabel(zone.pollinationRate)}</div>
+                  <div className="font-bold text-sm mb-0.5 truncate">{zone.name}</div>
+                  <div className="text-[10px] opacity-90 truncate">{getStatusLabel(zone.pollinationRate)}</div>
                 </div>
 
                 {/* Pollination Opportunity Score Badge */}
-                <div className="absolute top-3 right-3">
-                  <div className={`px-2 py-1 rounded text-[10px] font-bold ${getOpportunityColor(zone.pollinationOpportunityScore)}`}>
+                <div className="absolute top-2 right-2">
+                  <div className={`px-1.5 py-0.5 rounded text-[9px] font-bold ${getOpportunityColor(zone.pollinationOpportunityScore)}`}>
                     {zone.pollinationOpportunityScore}/100
                   </div>
                 </div>
 
                 {/* Stats on tile - simplified, no overlay boxes */}
-                <div className="absolute bottom-4 left-4 right-4">
-                  <div className="text-white text-sm font-semibold">{zone.pollinationRate}%</div>
-                  <div className="text-white/80 text-xs">{zone.flowers} flowers</div>
-                  <div className="text-white/80 text-xs mt-1">⏱ {zone.timeRemainingInAnthesis}</div>
+                <div className="absolute bottom-2 left-2 right-2">
+                  <div className="text-white text-xs font-semibold truncate">{zone.pollinationRate}%</div>
+                  <div className="text-white/80 text-[10px] truncate">{zone.flowers}</div>
+                  <div className="text-white/80 text-[10px] truncate">⏱ {zone.timeRemainingInAnthesis}</div>
                 </div>
 
                 {/* Simplified hover overlay - minimal info, not scrollable */}
@@ -231,14 +231,14 @@ export default function GreenhouseMap({ zoneCount, zones, highlightedZone }: Gre
 
               {/* Aisle between zones (walkway) - only between zones, not after last */}
               {idx < zoneData.length - 1 && (
-                <div className="w-12 bg-gray-300 rounded flex-shrink-0"></div>
+                <div className="w-6 bg-gray-300 rounded flex-shrink-0"></div>
               )}
             </React.Fragment>
           ))}
         </div>
 
         {/* View Zone buttons */}
-        <div className="flex gap-3 mt-3 w-full">
+        <div className="flex gap-2 mt-3 w-full">
           {zoneData.map((zone, idx) => (
             <React.Fragment key={idx}>
               <button
@@ -249,10 +249,10 @@ export default function GreenhouseMap({ zoneCount, zones, highlightedZone }: Gre
                 className="flex-1 h-8 bg-gray-200 hover:bg-gray-300 rounded text-center flex items-center justify-center transition-colors" 
                 style={{ minWidth: 0 }}
               >
-                <span className="text-xs text-gray-700 font-medium">View Zone</span>
+                <span className="text-[10px] text-gray-700 font-medium truncate px-1">View Zone</span>
               </button>
               {idx < zoneData.length - 1 && (
-                <div className="w-12 flex-shrink-0"></div>
+                <div className="w-6 flex-shrink-0"></div>
               )}
             </React.Fragment>
           ))}
