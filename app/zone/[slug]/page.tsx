@@ -279,10 +279,10 @@ export default async function ZoneDetailPage({ params }: { params: Promise<{ slu
                       </span>
                       <div className="flex items-center gap-1">
                         <span className="text-lg">🌼</span>
-                        <span className="text-primary font-semibold">{scan.anthesis}</span>
-                        <span className="text-xs text-primary">anthesis</span>
+                        <span className="text-green-700 font-semibold">{scan.anthesis}</span>
+                        <span className="text-xs text-green-700 font-medium">anthesis</span>
                         {scan.anthesisDelta !== 0 && (
-                          <span className={`text-xs font-medium ${scan.anthesisDelta > 0 ? "text-primary" : "text-red-600"}`}>
+                          <span className={`text-xs font-medium ${scan.anthesisDelta > 0 ? "text-green-700" : "text-red-600"}`}>
                             ({scan.anthesisDelta > 0 ? "↑" : "↓"}{Math.abs(scan.anthesisDelta)})
                           </span>
                         )}
